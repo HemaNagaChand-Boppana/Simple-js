@@ -1,0 +1,66 @@
+h1{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 50px;
+}
+
+
+.container{
+    display:flex;
+    gap:20px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    padding: 20px;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    border: .5px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+}
+
+.box:hover{
+    cursor: pointer;
+}
+
+.greet{
+    display: flex;
+    gap:5px;
+    align-items: center;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+#input-bx{
+    height: 25px;
+    width: 200px;
+    border-radius: 7px;
+}
+
+#greet-button{
+    height: 30px;
+    width: 75px;
+    border-radius: 7px;
+    background-color: aqua;
+}
+
+.set-red{
+    background-color: red;
+}
+
+.set-blue{
+    background-color: blue;
+}
+
+.set-green{
+    background-color: green;
+}
+
+.set-yellow{
+    background-color: yellow;
+}
