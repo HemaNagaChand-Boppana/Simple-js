@@ -3,7 +3,8 @@ const greet_button = document.getElementById('greet-button')
 
 greet_button.addEventListener("click",()=>{
     const name = document.getElementById('input-bx').value;
-    msg.innerText = "Hello, "+name;
+    if(name!="")
+    msg.innerText = "Hello, "+name+"!";
 })
 
 const red = document.getElementById("red");
@@ -25,4 +26,5 @@ green.addEventListener("click",()=>{
 
 yellow.addEventListener("click",()=>{
     yellow.classList.toggle('set-yellow');
+
 })
